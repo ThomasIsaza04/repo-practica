@@ -50,4 +50,4 @@ repo-practica/
 
 ## Autor
 
-Proyecto desarrollado como parte del curso ADSO - SENA CTMA
+Proyecto desarrollado por Thomas Isaza como parte del curso ADSO - SENA CTMA
